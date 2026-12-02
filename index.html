@@ -27,21 +27,6 @@ html[data-theme=dark] #msg{color:#f2a0a0}
 html[data-theme=dark] #sup{color:#e8a6d2 !important;text-shadow:none !important}
 html[data-theme=dark] a{color:#8fd1bc}
 
-
-/* 3D all controls */
-input{background:linear-gradient(180deg,#eef3f1 0%,#fff 40%);border:1px solid #8fb5a9 !important;border-radius:10px;box-shadow:inset 0 3px 6px rgba(40,70,60,.22),0 1px 0 #fff}
-select{background:linear-gradient(180deg,#fff 0%,#d9eee7 100%) !important;border:1px solid #5f9a8a !important;box-shadow:0 4px 0 #4d8a79,0 7px 12px rgba(40,70,60,.25),inset 0 1px 0 #fff;margin-bottom:8px !important}
-select:active{transform:translateY(3px);box-shadow:0 1px 0 #4d8a79,inset 0 2px 4px rgba(0,0,0,.15)}
-summary{display:inline-block;list-style-position:inside;padding:8px 14px;border:1px solid #5f9a8a;border-radius:12px;background:linear-gradient(180deg,#fff 0%,#d9eee7 100%);box-shadow:0 4px 0 #4d8a79,0 7px 12px rgba(40,70,60,.25),inset 0 1px 0 #fff;cursor:pointer;margin-bottom:8px;transition:transform .08s ease,box-shadow .08s ease}
-summary:active{transform:translateY(3px);box-shadow:0 1px 0 #4d8a79,inset 0 2px 4px rgba(0,0,0,.15)}
-.chip{background:linear-gradient(180deg,#fff 0%,#e6f2ee 100%);box-shadow:0 3px 0 #9cc2b6,0 5px 8px rgba(40,70,60,.18),inset 0 1px 0 #fff;transition:transform .08s ease,box-shadow .08s ease}
-.chip:active{transform:translateY(2px);box-shadow:0 1px 0 #9cc2b6,inset 0 2px 3px rgba(0,0,0,.12)}
-.c{box-shadow:0 4px 0 #cfe2dc,0 8px 14px rgba(40,70,60,.14),inset 0 1px 0 #fff}
-html[data-theme=dark] input{background:linear-gradient(180deg,#120f0e 0%,#1f1b19 50%) !important;border-color:#4f8b7c !important;box-shadow:inset 0 3px 7px rgba(0,0,0,.65),0 1px 0 rgba(255,255,255,.06)}
-html[data-theme=dark] select{background:linear-gradient(180deg,#2e2926 0%,#1b1715 100%) !important;border-color:#4f8b7c !important;box-shadow:0 4px 0 #2f5f52,0 8px 14px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.1)}
-html[data-theme=dark] summary{background:linear-gradient(180deg,#2e2926 0%,#1b1715 100%);border-color:#4f8b7c;color:#8fd1bc;box-shadow:0 4px 0 #2f5f52,0 8px 14px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.1)}
-html[data-theme=dark] .chip{background:linear-gradient(180deg,#2e2926 0%,#1b1715 100%);box-shadow:0 3px 0 #2f5f52,0 5px 8px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08)}
-html[data-theme=dark] .c{box-shadow:0 4px 0 #0e0c0b,0 8px 14px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
 /* 3D buttons and icons */
 button{background:linear-gradient(180deg,#ffffff 0%,#d9eee7 100%);border:1px solid #5f9a8a;box-shadow:0 4px 0 #4d8a79,0 7px 12px rgba(40,70,60,.28),inset 0 1px 0 rgba(255,255,255,.95);text-shadow:0 1px 0 rgba(255,255,255,.85);transition:transform .08s ease,box-shadow .08s ease;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:active{transform:translateY(3px);box-shadow:0 1px 0 #4d8a79,0 2px 4px rgba(40,70,60,.3),inset 0 2px 4px rgba(0,0,0,.14)}
@@ -85,7 +70,7 @@ var b=document.getElementById("thm");if(!b)return;b.querySelector(".ic").textCon
 document.getElementById("thm").onclick=function(){var m=get();var n=M[(M.indexOf(m)+1)%3];try{localStorage.setItem(K,n)}catch(e){}apply()};
 if(window.matchMedia){var q=matchMedia("(prefers-color-scheme: dark)");var f=function(){if(get()==="auto")apply()};if(q.addEventListener)q.addEventListener("change",f);else if(q.addListener)q.addListener(f)}
 apply()})();
-</script><script id="offjs">(function(){var VER="7eb4d335e5",F=[["a_0.bin", 2292048, "1f4aadd2"], ["a_1.bin", 2201328, "70285fd3"], ["a_2.bin", 86688, "a8bc3da2"], ["a_3.bin", 2542752, "c5c06290"], ["a_4.bin", 2258352, "2de03496"], ["a_5.bin", 2669760, "f28c2556"], ["a_6.bin", 1865088, "548b5a92"], ["a_7.bin", 2545344, "98ad5996"], ["a_8.bin", 1976688, "29b390bd"], ["a_9.bin", 1850544, "281af5e9"], ["a_10.bin", 1811376, "d965738a"], ["a_11.bin", 2107440, "b539f8df"], ["a_12.bin", 2683872, "a702d992"], ["a_13.bin", 2161728, "7f06ebfc"], ["a_14.bin", 2856096, "ea44091f"], ["a_15.bin", 2372256, "b4e99454"], ["a_16.bin", 2271024, "d78b6e22"], ["a_17.bin", 2044224, "b9b8b419"], ["a_18.bin", 147024, "bad4f277"], ["a_19.bin", 160560, "694a18fb"], ["a_20.bin", 1359936, "15ff7a2b"], ["a_21.bin", 1035648, "75d764a0"], ["a_22.bin", 1507392, "b8d266ed"], ["a_23.bin", 1428624, "3b4a295c"], ["a_24.bin", 780768, "2c0be262"], ["a_25.bin", 2422368, "6fc07c67"], ["a_26.bin", 938736, "73cf251d"], ["a_27.bin", 90432, "953690fc"], ["a_28.bin", 1212624, "39b8f13c"], ["a_29.bin", 1225584, "721e473e"], ["manifest.webmanifest", 461, "2d838797"], ["icon-192.png", 4458, "cc856cd6"], ["icon-512.png", 12181, "9dc27981"], ["apple-touch-icon.png", 4289, "6a9957a9"]],TOT=50927693,CN="dict-offline",K="offline_state";
+</script><script id="offjs">(function(){var VER="cc67efd9ea",F=[["a_0.bin", 2292048, "1f4aadd2"], ["a_1.bin", 2201328, "70285fd3"], ["a_2.bin", 86688, "a8bc3da2"], ["a_3.bin", 2542752, "c5c06290"], ["a_4.bin", 2258352, "2de03496"], ["a_5.bin", 2669760, "f28c2556"], ["a_6.bin", 1865088, "548b5a92"], ["a_7.bin", 2545344, "98ad5996"], ["a_8.bin", 1976688, "29b390bd"], ["a_9.bin", 1850544, "281af5e9"], ["a_10.bin", 1811376, "d965738a"], ["a_11.bin", 2107440, "b539f8df"], ["a_12.bin", 2683872, "a702d992"], ["a_13.bin", 2161728, "7f06ebfc"], ["a_14.bin", 2856096, "ea44091f"], ["a_15.bin", 2372256, "b4e99454"], ["a_16.bin", 2271024, "d78b6e22"], ["a_17.bin", 2044224, "b9b8b419"], ["a_18.bin", 147024, "bad4f277"], ["a_19.bin", 160560, "694a18fb"], ["a_20.bin", 1359936, "15ff7a2b"], ["a_21.bin", 1035648, "75d764a0"], ["a_22.bin", 1507392, "b8d266ed"], ["a_23.bin", 1428624, "3b4a295c"], ["a_24.bin", 780768, "2c0be262"], ["a_25.bin", 2422368, "6fc07c67"], ["a_26.bin", 938736, "73cf251d"], ["a_27.bin", 90432, "953690fc"], ["a_28.bin", 1212624, "39b8f13c"], ["a_29.bin", 1225584, "721e473e"], ["manifest.webmanifest", 461, "2d838797"], ["icon-192.png", 4458, "cc856cd6"], ["icon-512.png", 12181, "9dc27981"], ["apple-touch-icon.png", 4289, "6a9957a9"]],TOT=50927693,CN="dict-offline",K="offline_state";
 var $=function(i){return document.getElementById(i)};
 function mb(n){return (n/1048576).toFixed(1)+" MB"}
 function msg(a,e){$("offmsg").innerHTML='<div dir="rtl">'+a+'</div>'}
