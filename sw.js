@@ -1,4 +1,4 @@
-const V="ec3e4163d3",S="dict-shell-"+V,O="dict-offline";
+const V="ebf4eb4f94",S="dict-shell-"+V,O="dict-offline";
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(S).then(c=>c.addAll(["./","./index.html","./manifest.webmanifest","./icon-192.png","./apple-touch-icon.png"])))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==S&&x!==O).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET")return;const u=new URL(r.url);if(u.origin!==location.origin)return;
