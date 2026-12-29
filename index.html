@@ -365,6 +365,13 @@ html[data-theme=dark] #offgrade button.done span{color:var(--sage)}
   *{transition:none!important;animation:none!important}
   .st.hero:hover,.st.row:hover,.st.row:hover .chev{transform:none}
 }
+
+/* brand logo replaces the supervision name line */
+.sup2{line-height:0}
+.sup2 .brandlogo{display:none;width:auto;height:clamp(112px,12vw,141px);margin-left:auto}
+.sup2 .brandlogo.navy{display:block}
+html[data-theme=dark] .sup2 .brandlogo.navy{display:none}
+html[data-theme=dark] .sup2 .brandlogo.white{display:block}
 </style><script>(function(){try{var m=localStorage.getItem("theme_mode")||"auto";var d=m==="dark"||(m==="auto"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light"}catch(e){}})()</script></head><body>
 <div id="splash" aria-hidden="true"><div class="sp"><span>Talking Dictionary</span><em dir="rtl">قاموس ناطق</em></div></div>
 <div class="grain" aria-hidden="true"></div>
@@ -379,7 +386,7 @@ html[data-theme=dark] #offgrade button.done span{color:var(--sage)}
 </div>
 <div id="home">
 <div class="hero2">
-<div class="sup2"><span class="slab">تحت إشراف</span><b>الأستاذ أحمد سالم</b><small>مدرّس اللغة الإنجليزية · المرحلة الثانوية</small></div>
+<div class="sup2"><img class="brandlogo navy" src="logo-ahmed-salem-navy.svg" alt="الأستاذ أحمد سالم" width="146" height="96"><img class="brandlogo white" src="logo-ahmed-salem-white.svg" alt="الأستاذ أحمد سالم" width="146" height="96"></div>
 <div class="side">
 <div class="hs"><input id="hq" type="search" dir="rtl" placeholder="ابحث عن كلمة" aria-label="ابحث عن كلمة" autocomplete="off"><span class="mag" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span><button id="hsgo" type="button" aria-label="ابحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></button></div>
 <div id="hist" class="hist" hidden></div>
